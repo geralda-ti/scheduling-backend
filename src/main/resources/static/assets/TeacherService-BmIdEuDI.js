@@ -1,0 +1,1 @@
+import{a as t}from"./AxiosInterceptor-6asmi0R9.js";const a="/teachers",r=async()=>t.get(a),c=async e=>t.post(a,JSON.stringify(e),{headers:{"Content-Type":"application/json"}}),o=async e=>t.get(a+"/"+e),p=async(e,n)=>t.put(a+"/"+e,n,{headers:{"Content-Type":"application/json"}}),h=async e=>t.delete(a+"/"+e);export{o as a,c,h as d,r as g,p as u};
