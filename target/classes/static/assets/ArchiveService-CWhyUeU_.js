@@ -1,1 +1,0 @@
-import{a as s}from"./AxiosInterceptor-6asmi0R9.js";const r="/archives",c=async e=>s.post(r,JSON.stringify(e),{headers:{"Content-Type":"application/json"}}),o=(e,t)=>{const a={};return e&&(a.academicYear=e),t&&(a.semester=t),s.get(r,{params:a})},i=async(e,t)=>s.delete(r,{params:{academicYear:e,semester:t}}),p=()=>s.get(r+"/options");export{p as a,c,i as d,o as g};

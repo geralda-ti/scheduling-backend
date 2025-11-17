@@ -1,0 +1,17 @@
+**/nbproject/private
+**/nbproject/*-private.properties
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionBackup
+pom.xml.next
+release.properties
+
+*.class
+*.log
+*.jar
+*.war
+*.ear
+
+.DS_Store
+Thumbs.db
